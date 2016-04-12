@@ -10,3 +10,4 @@ This wiki explain how to use the code found in this repository.
 - Launch the installer
 - Select **mingw32-base** and **mingw32-gcc-g++** in MinGW Installation Manager
 - In the menu : Installation -> Apply Changes
+- Add [MinGW Installation Path]\bin in *PATH* environment variable
