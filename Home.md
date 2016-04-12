@@ -4,5 +4,5 @@ This wiki explain how to use the code found in this repository.
 
 # Windows
 
-Intall [git for windows](https://git-scm.com/download/win)
-Clone the repository `git clone https://github.com/puchka/c.git`
+- Intall [git for windows](https://git-scm.com/download/win)
+- Clone the repository `git clone https://github.com/puchka/c.git`
