@@ -8,5 +8,5 @@ This wiki explain how to use the code found in this repository.
 - Clone the repository `git clone https://github.com/puchka/c.git`
 - Download [mingw installer](https://sourceforge.net/projects/mingw/)
 - Launch the installer
-- Select mingw32-base in MinGW Installation Manager
+- Select **mingw32-base** and **mingw32-gcc-g++** in MinGW Installation Manager
 - In the menu : Installation -> Apply Changes
